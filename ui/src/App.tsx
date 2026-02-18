@@ -159,7 +159,7 @@ function App() {
   // --- MCP App initialization (CRITICAL -- follows plantuml-app pattern exactly) ---
   useEffect(() => {
     const mcpApp = new McpApp(
-      { name: "music-app", version: "0.1.0" },
+      { name: "abc-music-app", version: "0.1.0" },
       {},
       { autoResize: false },
     );

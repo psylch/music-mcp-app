@@ -13,11 +13,11 @@ const DIST_DIR = path.join(import.meta.dirname, "..", "..", "dist");
 
 function createServer(): McpServer {
   const server = new McpServer({
-    name: "music-app",
+    name: "abc-music-app",
     version: "0.1.0",
   });
 
-  const resourceUri = "ui://music-app/index.html";
+  const resourceUri = "ui://abc-music-app/index.html";
 
   registerAppTool(
     server,
