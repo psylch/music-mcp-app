@@ -81,8 +81,8 @@ ABC notation guide:
               ui: {
                 height: 560,
                 csp: {
-                  // SoundFont CDN for instrument samples (if using soundfont-player)
-                  connectDomains: ["https://gleitz.github.io"],
+                  connectDomains: ["https://gleitz.github.io", "https://esm.sh"],
+                  resourceDomains: ["https://esm.sh"],
                 },
               },
             },
